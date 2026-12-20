@@ -30,7 +30,7 @@ To view the project locally:
 
 ## 🖥️ Preview
 
-![Smart City View](Screenshot%202026-02-13%20at%204.15.52%E2%80%AFpm.png)
+![Smart City View](preview.png)
 
 ## 🤝 Contributing
 
